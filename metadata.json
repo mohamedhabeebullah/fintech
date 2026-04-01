@@ -1,0 +1,5 @@
+{
+  "name": "FinDash - Modern Finance Dashboard",
+  "description": "A clean, modern, and responsive financial dashboard built with React, Tailwind CSS, and Recharts. Features role-based UI, interactive charts, and a 3D-style theme.",
+  "requestFramePermissions": []
+}
